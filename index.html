@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Paradise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- OVERLAY -->
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<!-- CART SIDEBAR -->
+<div class="cart-sidebar" id="cartSidebar">
+  <h3>🛒 Giỏ Hàng</h3>
+  <div id="cartItems"></div>
+  <h4 id="cartTotal">Tổng: 0 VNĐ</h4>
+  <button onclick="openCheckout()">Thanh toán</button>
+  <button onclick="clearCart()">Xóa tất cả</button>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="checkout-modal" id="checkoutModal">
+  <div class="checkout-box">
+    <h3>Thông tin khách hàng</h3>
+    <input type="text" id="customerName" placeholder="Họ tên">
+    <input type="text" id="customerPhone" placeholder="Số điện thoại">
+    <input type="text" id="customerAddress" placeholder="Địa chỉ">
+    <button onclick="submitOrder()">Xác nhận đặt hàng</button>
+    <button onclick="closeCheckout()">Hủy</button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div id="toast"></div>
+
+<!-- DARK MODE BUTTON -->
+<button class="dark-toggle" onclick="toggleDarkMode()">🌙</button>
+<header>
+  <h1>🍔 Minh Nhân</h1>
+  <div class="cart">🛒 Giỏ hàng: <span id="cartCount">0</span></div>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Chào Mừng Bạn Đến Với Ẩm Thực Chúng Tôi</h2>
+    <button onclick="scrollToMenu()">Xem Thực Đơn</button>
+  </div>
+</section>
+
+<div class="container">
+
+  <aside class="sidebar">
+    <h3>Tìm kiếm</h3>
+    <input type="text" id="searchInput" placeholder="Nhập tên món...">
+
+    <h3>Danh mục</h3>
+    <div class="filter-group" id="categoryList"></div>
+  </aside>
+
+  <main class="main-content" id="foodList"></main>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
